@@ -1,0 +1,17 @@
+{
+ "name": "Nishchint Partner",
+ "short_name": "Partner",
+ "start_url": "/nishchint-partner/",
+ "scope": "/nishchint-partner/",
+ "display": "standalone",
+ "background_color": "#16181D",
+ "theme_color": "#16181D",
+ "icons": [
+  {
+   "src": "/nishchint-partner/icon.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
